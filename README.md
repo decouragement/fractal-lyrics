@@ -34,8 +34,8 @@ MIT
 
 ### Theme
 
-![Fractal Theme](screenshots/sc_theme.webp)
+![Fractal Theme](screenshots/lyrics_screenshot.png)
 
 ### Lyrics
 
-![Fractal Lyrics](screenshots/lyrics_sc.webp)
+![Fractal Lyrics](screenshots/theme_sc.png)
